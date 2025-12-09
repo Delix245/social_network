@@ -1,9 +1,7 @@
 import { createApp } from 'vue';
-import ExampleComponent from './components/ExampleComponent.vue';
+import App from './App.vue';
+import router from "./router.js";
 
-
-const app = createApp({});
-
-app.component('example-component', ExampleComponent);
-
-app.mount('#app');
+createApp(App)
+    .use(router)
+    .mount('#app');
